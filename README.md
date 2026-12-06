@@ -15,6 +15,10 @@
 
 在 [Releases](../../releases) 页面下载 `Fika-Server-Config-v4.4.1.exe`，下载后重命名为 `Fika服务端配置.exe` 即可使用。
 
+## 相关仓库
+
+- 客户端配置工具：https://github.com/OrangeArtc0915/Fika-Client
+
 ## 使用
 
 1. 把 `Fika服务端配置.exe` 放到 SPT 根目录（与 `SPT_Runtime` 文件夹同一层）。
